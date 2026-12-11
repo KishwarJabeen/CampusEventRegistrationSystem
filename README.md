@@ -1,4 +1,4 @@
-# Campus Event Registration System
+# Campus Event Registration System Asp .Net Core Mvc Project  
 
 ## Project Overview
 
