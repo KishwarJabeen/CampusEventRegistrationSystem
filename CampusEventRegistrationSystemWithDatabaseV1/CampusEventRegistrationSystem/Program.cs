@@ -1,5 +1,6 @@
 
 using CampusEventRegistrationSystem.Data;
+using CampusEventRegistrationSystem.Exporters;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -12,6 +13,10 @@ builder.Services.AddDbContext<ApplicationDbContext>(options => options.UseSqlSer
         builder.Configuration.GetConnectionString("DefaultConnection")
     )
 );
+
+builder.Services.AddScoped<CsvRegistrationExporter>();
+builder.Services.AddScoped<JsonRegistrationExporter>();
+builder.Services.AddScoped<XmlRegistrationExporter>();
 
 var app = builder.Build();
 

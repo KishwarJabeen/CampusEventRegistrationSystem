@@ -3,20 +3,40 @@
   "WorkspaceRootPath": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|e:\\c# practice\\campuseventregistrationsystem\\campuseventregistrationsystem\\views\\registrations\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|solutionrelative:views\\registrations\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|e:\\c# practice\\campuseventregistrationsystem\\campuseventregistrationsystem\\controllers\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|solutionrelative:controllers\\registrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|e:\\c# practice\\campuseventregistrationsystem\\campuseventregistrationsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|e:\\c# practice\\campuseventregistrationsystem\\campuseventregistrationsystem\\views\\registrations\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|solutionrelative:views\\registrations\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|e:\\c# practice\\campuseventregistrationsystem\\campuseventregistrationsystem\\views\\registrations\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|solutionrelative:views\\registrations\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|e:\\c# practice\\campuseventregistrationsystem\\campuseventregistrationsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|e:\\c# practice\\campuseventregistrationsystem\\campuseventregistrationsystem\\views\\registrations\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|solutionrelative:views\\registrations\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|e:\\c# practice\\campuseventregistrationsystem\\campuseventregistrationsystem\\exporters\\xmlregistrationexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|solutionrelative:exporters\\xmlregistrationexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|e:\\c# practice\\campuseventregistrationsystem\\campuseventregistrationsystem\\exporters\\jsonregistrationexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|solutionrelative:exporters\\jsonregistrationexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|e:\\c# practice\\campuseventregistrationsystem\\campuseventregistrationsystem\\exporters\\csvregistrationexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|solutionrelative:exporters\\csvregistrationexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|e:\\c# practice\\campuseventregistrationsystem\\campuseventregistrationsystem\\exporters\\iregistrationexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|solutionrelative:exporters\\iregistrationexporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|e:\\c# practice\\campuseventregistrationsystem\\campuseventregistrationsystem\\views\\events\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B286F85A-7736-429D-94C7-CD88DF2DBD68}|CampusEventRegistrationSystem.csproj|solutionrelative:views\\events\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +46,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 360,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,54 +58,119 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAACcAAAAAAAAAAAAAADgAAABIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-04T07:29:38.685Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAACIAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T07:26:26.485Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Views\\Registrations\\Create.cshtml",
-              "RelativeDocumentMoniker": "Views\\Registrations\\Create.cshtml",
-              "ToolTip": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Views\\Registrations\\Create.cshtml",
-              "RelativeToolTip": "Views\\Registrations\\Create.cshtml",
-              "ViewState": "AgIAACUAAAAAAAAAAAAgwEUAAAAAAAAAAAAAAA==",
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Views\\Registrations\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Registrations\\Edit.cshtml",
+              "ToolTip": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Views\\Registrations\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Registrations\\Edit.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAuwD8AAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-04T07:25:09.322Z",
+              "WhenOpened": "2026-12-07T08:32:19.464Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Views\\Registrations\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Registrations\\Index.cshtml",
               "ToolTip": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Views\\Registrations\\Index.cshtml",
               "RelativeToolTip": "Views\\Registrations\\Index.cshtml",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAgwCgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-04T07:24:52.647Z",
+              "WhenOpened": "2026-12-07T08:17:16.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T08:09:03.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "XmlRegistrationExporter.cs",
+              "DocumentMoniker": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Exporters\\XmlRegistrationExporter.cs",
+              "RelativeDocumentMoniker": "Exporters\\XmlRegistrationExporter.cs",
+              "ToolTip": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Exporters\\XmlRegistrationExporter.cs",
+              "RelativeToolTip": "Exporters\\XmlRegistrationExporter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T08:08:42.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JsonRegistrationExporter.cs",
+              "DocumentMoniker": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Exporters\\JsonRegistrationExporter.cs",
+              "RelativeDocumentMoniker": "Exporters\\JsonRegistrationExporter.cs",
+              "ToolTip": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Exporters\\JsonRegistrationExporter.cs",
+              "RelativeToolTip": "Exporters\\JsonRegistrationExporter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T08:07:45.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CsvRegistrationExporter.cs",
+              "DocumentMoniker": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Exporters\\CsvRegistrationExporter.cs",
+              "RelativeDocumentMoniker": "Exporters\\CsvRegistrationExporter.cs",
+              "ToolTip": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Exporters\\CsvRegistrationExporter.cs",
+              "RelativeToolTip": "Exporters\\CsvRegistrationExporter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T08:07:08.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRegistrationExporter.cs",
+              "DocumentMoniker": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Exporters\\IRegistrationExporter.cs",
+              "RelativeDocumentMoniker": "Exporters\\IRegistrationExporter.cs",
+              "ToolTip": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Exporters\\IRegistrationExporter.cs",
+              "RelativeToolTip": "Exporters\\IRegistrationExporter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T08:02:45.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Views\\Events\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Events\\Index.cshtml",
+              "ToolTip": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Views\\Events\\Index.cshtml",
+              "RelativeToolTip": "Views\\Events\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T07:42:58.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegistrationsController.cs",
+              "DocumentMoniker": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Controllers\\RegistrationsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RegistrationsController.cs",
+              "ToolTip": "E:\\C# Practice\\CampusEventRegistrationSystem\\CampusEventRegistrationSystem\\Controllers\\RegistrationsController.cs",
+              "RelativeToolTip": "Controllers\\RegistrationsController.cs",
+              "ViewState": "AgIAABsBAAAAAAAAAAAAADkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T07:33:48.83Z",
               "EditorCaption": ""
             }
           ]

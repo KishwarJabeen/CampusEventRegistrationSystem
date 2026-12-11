@@ -59,7 +59,6 @@ E:\C# Practice\CampusEventRegistrationSystem\CampusEventRegistrationSystem\bin\D
 E:\C# Practice\CampusEventRegistrationSystem\CampusEventRegistrationSystem\bin\Debug\net9.0\System.Runtime.Caching.dll
 E:\C# Practice\CampusEventRegistrationSystem\CampusEventRegistrationSystem\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
 E:\C# Practice\CampusEventRegistrationSystem\CampusEventRegistrationSystem\bin\Debug\net9.0\System.Security.Permissions.dll
-E:\C# Practice\CampusEventRegistrationSystem\CampusEventRegistrationSystem\bin\Debug\net9.0\System.Text.Json.dll
 E:\C# Practice\CampusEventRegistrationSystem\CampusEventRegistrationSystem\bin\Debug\net9.0\System.Windows.Extensions.dll
 E:\C# Practice\CampusEventRegistrationSystem\CampusEventRegistrationSystem\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
 E:\C# Practice\CampusEventRegistrationSystem\CampusEventRegistrationSystem\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll

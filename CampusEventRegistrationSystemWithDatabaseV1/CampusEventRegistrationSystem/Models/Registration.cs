@@ -24,5 +24,6 @@ namespace CampusEventRegistrationSystem.Models
 
         // Navigation Property
         public Event? Event { get; set; }
+        public DateTime RegistrationDate { get; set; }
     }
 }

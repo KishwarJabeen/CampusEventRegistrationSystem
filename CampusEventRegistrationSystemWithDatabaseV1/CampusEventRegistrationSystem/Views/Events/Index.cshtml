@@ -24,6 +24,7 @@
             <th>Description</th>
             <th>Event Date</th>
             <th>Venue</th>
+            <th>Available Seats</th>
             <th>Actions</th>
         </tr>
     </thead>
@@ -35,6 +36,7 @@
                 <td>@item.Description</td>
                 <td>@item.EventDate.ToShortDateString()</td>
                 <td>@item.Venue</td>
+                <td>@item.AvailableSeats</td>
                 <td>
                     <a asp-action="Edit" asp-route-id="@item.EventId" class="btn btn-warning">Edit</a>
                 <a asp-action="Delete" asp-route-id="@item.EventId" class="btn btn-danger">Delete</a>
