@@ -170,3 +170,36 @@ The Campus Event Registration System provides a centralized platform for managin
 **Framework:** ASP.NET Core MVC
 
 **Database:** Microsoft SQL Server
+
+## Database Relationship (ER Diagram)
+
+```mermaid
+erDiagram
+    EVENT ||--o{ REGISTRATION : has
+
+    EVENT {
+        int EventId PK
+        string EventName
+        string Description
+        datetime EventDate
+        string Venue
+        int AvailableSeats
+    }
+
+    REGISTRATION {
+        int RegistrationId PK
+        string StudentName
+        string Email
+        string ContactNumber
+        datetime RegistrationDate
+        int NumberOfParticipants
+        string ParticipationType
+        string Comments
+        int EventId FK
+    }
+```
+
+**Relationship:** One-to-Many (1:N)
+
+One Event can have multiple Registrations, but each
+Registration belongs to only one Event.
